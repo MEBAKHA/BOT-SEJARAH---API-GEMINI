@@ -11,4 +11,4 @@ Bot Python ini menggunakan webcam untuk menangkap gambar objek, mengirimkannya k
 Sebelum menjalankan, pastikan kamu sudah menginstal pustaka berikut di dalam lingkungan Python kamu (atau di dalam `.venv` jika menggunakannya):
 
 ```bash
-pip install opencv-python google-genai gtts
+pip install opencv-python google-genai gtts# BOT-SEJARAH---API-GEMINI
